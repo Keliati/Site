@@ -1,0 +1,25 @@
+@font-face {
+    font-family: 'Mightmare';
+    src: url("mightmare3.ttf") format("truetype");
+}
+
+body {
+    background: linear-gradient(0deg, #ffd5ff, #ffaaf8) no-repeat;
+    height: 100%;
+}
+
+.head {
+    font-size: 48px;
+    text-align: center;
+    font-family: "Mightmare";
+    text-decoration: underline;
+}
+
+.selection {
+    text-align: center;
+}
+
+
+body {
+    font-family: "Mightmare";
+}
