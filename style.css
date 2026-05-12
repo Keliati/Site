@@ -4,7 +4,7 @@
 }
 
 body {
-    background: linear-gradient(0deg, #ffd5ff, #ffaaf8) no-repeat;
+    background: linear-gradient(0deg, #ffd5ff, #ffaaf8) no-repeat fixed;
     height: 100%;
 }
 
