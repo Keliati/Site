@@ -1,0 +1,13 @@
+body {
+	background:linear-gradient(0deg,#00ffdd,#00ffbb) no-repeat;
+	background-size: cover;
+	min-height: 100vh;
+}
+
+.screen {
+	text-align: center;
+}
+
+.score {
+	font-size: 24px;
+}

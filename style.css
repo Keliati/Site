@@ -4,9 +4,13 @@
 }
 
 body {
-    background: linear-gradient(0deg, #ffd5ff, #ffaaf8) no-repeat fixed;
+    background:
+    radial-gradient(circle at top left, #dd44ff, transparent 20%) no-repeat fixed,
+    radial-gradient(circle at bottom right, #44ffdd,transparent 40%) no-repeat fixed,
+    linear-gradient(0deg, #ffd5ff, #ffaaf8) no-repeat fixed;
     height: 100%;
 }
+
 
 .head {
     font-size: 48px;
@@ -17,6 +21,11 @@ body {
 
 .selection {
     text-align: center;
+    font-size: 28px;
+    transition: 0.4s ease;
+}
+.selection:hover {
+    font-size: 32px;
 }
 
 
