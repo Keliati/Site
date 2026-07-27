@@ -13,7 +13,7 @@ window.addEventListener("keyup", (event) => {
 
 ////////
 let pause = false;
-let level = 90;
+let level = 0;
 let save_splot = 8;
 
 let player_position = [400,300]
